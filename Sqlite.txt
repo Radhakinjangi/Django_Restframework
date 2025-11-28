@@ -1,0 +1,17 @@
+1.python manage.py shell
+2.from django.db import connection
+3.cursor=connection.cursor()
+4.from yourAppName.models import fbvApp_MODELNAME
+   modelname.objects.create(name="radha",marks=85)
+   student.object.all()
+5.python -m sqlite3 db.sqlite3
+
+    #insert data
+4.cursor.execute("""INSERT into fbvApp_MODELNAME(firstName,lastName,testScore) VALUES('radha','kinjangi',10.0);""")
+5.connection.commit()
+
+    #verify data
+6.cursor.execute("SELECT * FROM fbvApp_Student;")
+7.rows=cursor.fetchall()
+8.for row in rows:print(row)
+9.cursor.close()
